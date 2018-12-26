@@ -18,7 +18,7 @@ Once you do either of these, your Camera Editing adventure begins... Are you rea
 
 # Table of Contents
 1. [The Main Menu](./The-Main-Menu)
-2. [The Preset Exporter](./The-Preset-Exporter)
+2. [The Preset Creator](./The-Preset-Creator)
 
 
 # Wiki Formatting
