@@ -54,7 +54,7 @@ Presets are Cameras that have been built for you. There are two kinds: **Officia
 ## Official
 Official presets are built into the program and can be accessed in Edit > Presets
 ## Unofficial
-Unofficial presets are made with the [The Preset Exporter](./The-Preset-Exporter) and can be accessed in Edit > Presets > Load LCPP.
+Unofficial presets are made with the [The Preset Creator](./The-Preset-Creator) and can be accessed in Edit > Presets > Load LCPP.
 > **Tip:** If you want one of your presets to become an "Official Preset", open a new issue with the title "Preset Request" and attach your .lcpp file.
 
 
