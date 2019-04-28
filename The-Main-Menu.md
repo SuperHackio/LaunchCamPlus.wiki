@@ -23,7 +23,7 @@ File > New [CTRL+N] creates a new camera file for you.
 > _Note: Launch Cam Plus will ask you if you want to make a new file if you already have one open._
 
 ## Open
-File > Open [CTRL+O] Allows you to choose a Camera file (.bcam)
+File > Open [CTRL+O] Allows you to choose a Camera file (.bcam) or a Galaxy Map Archive (.arc)
 > _Note: If the Camera Data is corrupt, LCP will fail to open it. Camera Data has only been reported corrupt after Dossun2 has been used on them._
 
 ## Save
@@ -56,6 +56,8 @@ Official presets are built into the program and can be accessed in Edit > Preset
 ## Unofficial
 Unofficial presets are made with the [The Preset Creator](./The-Preset-Creator) and can be accessed in Edit > Presets > Load LCPP.
 > **Tip:** If you want one of your presets to become an "Official Preset", open a new issue with the title "Preset Request" and attach your .lcpp file.
+### Compression
+As of The ????????????????? Update, You can now Compress .lcpp files. Compressed files cannot be submitted in a Preset Request, but they are a great way to save some space for yourself, or if you're sharing with someone specific and have a file size upload limit.
 
 
 # Camera Data
