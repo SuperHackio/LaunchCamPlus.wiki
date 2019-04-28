@@ -6,6 +6,7 @@ Launch Cam Plus provides users with a very useful Preset service. This is the Wi
 1. [What are Presets?](#what-are-presets)
 2. [Making a Preset](#making-a-preset)
 3. [Applying to go Official](#applying-to-go-official)
+4. [Compression](#compression)
 
 # What are Presets?
 Presets are saved in a custom file format called "Launch Cam Plus Preset" (.LCPP)<br/>Launch Cam Plus can use these presets when editing cameras.<br/>These are useful if you don't want to make the same camera multiple times over during the development of your levels, or if you want to help someone (be it the entire community, or just your teammates) get a specific camera into their level.
@@ -25,3 +26,6 @@ If you have made a preset that is valuable enough to be added to the Official Pr
 - A green Preset Accepted tag means your preset will be included in the next version of Launch Cam Plus.
 - A red Preset Unaccepted tag means your preset will not be included. You'll be told why it wasn't included.
 > _Note: Once your issue has been reviewed and tagged, it will be closed._
+
+# Compression
+As of The ????????????????? Update, users can **Compress** .lcpp files into **smaller** .lcpc files. You'll see that a compressed preset file cannot be submitted during a preset request, and that is because the two formats are very different, thus, the uncompressed one is needed to properly add a new Official Preset.
