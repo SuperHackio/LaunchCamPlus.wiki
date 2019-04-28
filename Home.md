@@ -3,11 +3,13 @@
 
 ### Requirements for practical usage:
 * SMG1/2 Camera Data (.BCAM)
+* SMG1/2 Galaxy Map Archive (.ARC)
 * Windows (Or something to run the .EXE)
 
 ## Getting a BCAM
 To get a BCAM file, you will need the Map.arc (Example: RedBlueExGalaxy**Map**.arc) You can open the Map file with a program like WiiExplorer.
-> _Note: Launch Cam Plus is going to allow you to open the Map.arc directly in the future_
+As of The Archive Activated Update, you may also open the Map.arc directly.
+As of The ????????????????? Update, you can also use ????????...
 
 ## Starting Launch Cam Plus
 When you open Launch Cam Plus, you can do a few things, such as open the Camera Data, or create a new set of Camera Data.
