@@ -15,6 +15,9 @@ This is the main control center of Launch Cam Plus.
     * [Official](#official)
     * [Unofficial](#unofficial)
 4. [Camera Data](#camera-data)
+    * [Positions](#positions)
+    * [Event Properties](#event-properties)
+    * [Ground Properties?](#ground-properties)
 ***
 # File Management
 Launch Cam Plus has 3 main functions that deal with files: Making a new file, Opening an existing file, and saving the opened file. This section will cover all of these.
@@ -80,12 +83,82 @@ The rotation range is -180-180, so you have 360 degrees to work with.
 This value is how far away from the Fixpoint the camera should be. Most of the time, the Fixpoint is Mario's position. 
 ### Allow D-Pad Rotation
 If checked, the player can rotate the camera using the D-pad in-game
-### Unknown Num2
-Unknown
+### Disable DPad Reset
+If checked, the camera will not reset the DPad angle when the camera activates
 ### Transition speed
 The time that the camera can change in. Smaller values mean the camera changes faster.
 ### End Transition speed
 The time the camera remains active after it deactivates
-
+### Ground Speed
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### Ground Move Delay
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### LOffset
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Field Of View
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### Max Y Movement
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### Min Y Movement
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### Air Move Delay
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### LOffsetV
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Upper and Lower borders
+Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
+If you figure it out, open a new issue and let me know.
+### UDown
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Disable Reset
+Disables the rotation resetting of the camera upon activation.
+This has been tested, and it's usage is not fully known
+### LOffsetRPOff
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Enable Blur
+Enables a blurry effect when the camera moves......presumably.
+### No PointOfView
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Collisionless
+Pretty self explanatory. When checked, the camera will ignore collision
+### VPanUse
+Unknown effects. If you figure it out, open a new issue and let me know.
 ***
-To be continued...
+## Positions
+Camera's have different positioning fields.
+### Fixed Point
+Offset from the actual Fixed Point that the camera looks at. In a standard camera, the actual fixpoint is usually Mario's position.
+### World Point
+Location in the world to put the camera. Used in `CAM_TYPE_EYEPOS_FIX`
+### Player Offset
+Offset from the actual Fixed Point that the camera looks at. In a standard camera, the actual fixpoint is usually Mario's position. (Unconfirmed)
+### Unknown Up
+Unknown effects. If you figure it out, open a new issue and let me know.
+### VPan Axis
+Unknown effects. If you figure it out, open a new issue and let me know.
+***
+## Event Properties
+Some properties are only used by events
+### Event Length
+The time (100 = 1 second) that the event is active for
+### Event Priority
+The Priority of the event. Higher numbers means that this event will override other events
+### Use End Transition (Use End Trans)
+Determines if the "End Transition Speed" value is used after this event is over
+### Use Transition (Use Trans)
+Determines if the "Transition Speed" value is used
+***
+## Ground Properties?
+These are unknown, but since they are prefixed with "G" internally, we assume they are for Ground Cameras
+### EndErpFrame
+Unknown effects. If you figure it out, open a new issue and let me know.
+### Thru
+Unknown effects. If you figure it out, open a new issue and let me know.
+### CamEndInt
+Unknown effects. If you figure it out, open a new issue and let me know.
