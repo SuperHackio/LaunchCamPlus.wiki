@@ -70,13 +70,14 @@ As of The Compression and Scanning Update, You can now Compress .lcpp files. Com
 # Camera Data
 This section explains what all the options do. If you don't know what one does, you can look here.
 ### Camera ID
-This is the ID of the camera. You link the camera to the object based on two things: The Camera Caller Type and the ID.
+This is the ID of the camera. You link the camera to the object based on two things: The [Camera Category](./The-Camera-Identification-Assistant#camera-categories) and the **ID**.
 - `c:XXXX` Links to Camera Areas (Example: c:0000 links to a Camera Area with a Camera ID of 0)
 - `s:XXXX` Links to Player Spawns. (Example: s:0000 links to a Spawn with a Camera ID of 0)
 - `e:__________XXX` Links to a specific object. Like a launch star. (Example: e:スーパースピンドライバー:001:00番目 links to a Launch star with Camera ID 1)
 - `o:__________` Special cameras for things like the default camera the galaxy will use.
 - `g:__________` Links to ground, but nobody knows how to use it yet so there isn't any special features for it.<br/>
-> _Note: Launch Cam Plus will display the English translation of known event cameras in the Camera List._
+> _Note: Launch Cam Plus will display the English translation of known event cameras in the Camera List._<br>
+> **TIP:** Launch Cam Plus has a [Camera Identification Assistant](./The-Camera-Identification-Assistant) if you need help getting a Camera ID.
 ### Camera Type
 This indicates what kind of camera this is. At the time of this writing, the community doesn't know how all the types work.  
 The most common one is CAM_TYPE_XZ_PARA, which is a simple camera that follows the player with a fixed rotation.
