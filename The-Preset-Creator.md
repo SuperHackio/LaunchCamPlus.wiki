@@ -22,7 +22,7 @@ To make a preset, you need to have made the cameras already before opening the P
 > **Tip:** If you accidentally added the wrong camera, you can select the incorrect camera and press the yellow arrow pointing left to remove it from the preset.
 
 # Applying to go Official
-If you have made a preset that is valuable enough to be added to the Official Preset bank, [Open a new issue](https://github.com/SuperHackio/LaunchCamPlus/issues/new) titled "**Preset Request**".<br/>Attach your LCPP file and submit the issue. You'll know if it's been accepted or not by the tag that will get added once it gets reviewed.
+If you have made a preset that is valuable enough to be added to the Official Preset bank, [Open a new issue](https://github.com/SuperHackio/LaunchCamPlus/issues/new/choose) titled "**Preset Request**". Alternatively, use the Issue Template for Presets.<br/>Attach your LCPP file and submit the issue. You'll know if it's been accepted or not by the tag that will get added once it gets reviewed.
 - A green Preset Accepted tag means your preset will be included in the next version of Launch Cam Plus.
 - A red Preset Unaccepted tag means your preset will not be included. You'll be told why it wasn't included.
 > _Note: Once your issue has been reviewed and tagged, it will be closed._
