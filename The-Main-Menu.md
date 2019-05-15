@@ -11,6 +11,7 @@ This is the main control center of Launch Cam Plus.
     * [Adding Cameras](#adding-cameras)
     * [Copy-Paste](#copy-paste)
     * [Deleting Cameras](#deleting-cameras)
+    * [Sorting Cameras](#sorting-cameras)
 3. [Presets](#presets)
     * [Official](#official)
     * [Unofficial](#unofficial)
@@ -51,6 +52,9 @@ Edit > Paste [SHFT+CTRL+V] Pastes the selected camera onto the selected camera.
 Edit > Delete [CTRL+DELETE] Deletes the selected camera.
 > _Note: If you delete all the cameras, Launch Cam Plus will force you to add one again._
 
+## Sorting Cameras
+The buttons labeled "Move Up" and "Move Down" allow you to re-arrange the camera order. This is purely for organization purposes and has no real affect on the output file other than the cameras are written in a different order.<br>
+An Automatic sorting option is available with Tools > Auto Sort
 
 # Presets
 Presets are Cameras that have been built for you. There are two kinds: **Official** & **Unofficial**
