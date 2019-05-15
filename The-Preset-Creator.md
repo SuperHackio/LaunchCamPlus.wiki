@@ -28,4 +28,4 @@ If you have made a preset that is valuable enough to be added to the Official Pr
 > _Note: Once your issue has been reviewed and tagged, it will be closed._
 
 # Compression
-As of The ????????????????? Update, users can **Compress** .lcpp files into **smaller** .lcpc files. You'll see that a compressed preset file cannot be submitted during a preset request, and that is because the two formats are very different, thus, the uncompressed one is needed to properly add a new Official Preset.
+As of The Compression and Scanning Update, users can **Compress** .lcpp files into **smaller** .lcpc files. You'll see that a compressed preset file cannot be submitted during a preset request, and that is because the two formats are very different, thus, the uncompressed one is needed to properly add a new Official Preset.
