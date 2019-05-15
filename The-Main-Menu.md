@@ -1,6 +1,6 @@
 This is the main control center of Launch Cam Plus.
 
-![The Main Menu with a BCAM loaded. It appears to be from a SMG2 Hack...](https://cdn.discordapp.com/attachments/417462094082867200/526815400500002837/unknown.png)
+![The Main Menu with a BCAM loaded. It appears to be from a SMG2 Hack...](https://cdn.discordapp.com/attachments/417462094082867200/578286125567836170/unknown.png)
 
 ## Features List
 1. [File Management](#file-management)
@@ -60,7 +60,7 @@ Official presets are built into the program and can be accessed in Edit > Preset
 Unofficial presets are made with the [The Preset Creator](./The-Preset-Creator) and can be accessed in Edit > Presets > Load LCPP.
 > **Tip:** If you want one of your presets to become an "Official Preset", open a new issue with the title "Preset Request" and attach your .lcpp file.
 ### Compression
-As of The ????????????????? Update, You can now Compress .lcpp files. Compressed files cannot be submitted in a Preset Request, but they are a great way to save some space for yourself, or if you're sharing with someone specific and have a file size upload limit.
+As of The Compression and Scanning Update, You can now Compress .lcpp files. Compressed files cannot be submitted in a Preset Request, but they are a great way to save some space for yourself, or if you're sharing with someone specific and have a file size upload limit.
 
 
 # Camera Data
@@ -95,8 +95,8 @@ If you figure it out, open a new issue and let me know.
 ### Ground Move Delay
 Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
 If you figure it out, open a new issue and let me know.
-### LOffset
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Front Zoom
+Determines how far in front of Mario to look at. Not used in CAM_TYPE_XZ_PARA
 ### Field Of View
 Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
 If you figure it out, open a new issue and let me know.
@@ -109,8 +109,8 @@ If you figure it out, open a new issue and let me know.
 ### Air Move Delay
 Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
 If you figure it out, open a new issue and let me know.
-### LOffsetV
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Height Zoom
+Determines how far up the camera needs to be. Also determines how far down the camera needs to be when falling. Not used in CAM_TYPE_XZ_PARA
 ### Upper and Lower borders
 Not too sure what this does. CAM_TYPE_XZ_PARA doesn't use it.
 If you figure it out, open a new issue and let me know.
@@ -119,16 +119,16 @@ Unknown effects. If you figure it out, open a new issue and let me know.
 ### Disable Reset
 Disables the rotation resetting of the camera upon activation.
 This has been tested, and it's usage is not fully known
-### LOffsetRPOff
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Sharp Zoom Movement
+Disables the smooth movement cause by Front Zoom and Height Zoom
 ### Enable Blur
 Enables a blurry effect when the camera moves......presumably.
-### No PointOfView
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Disable First Person
+If checked, the player can use First Person with the DPad
 ### Collisionless
 Pretty self explanatory. When checked, the camera will ignore collision
-### VPanUse
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Pan Bounds
+If checked, uses the Panning Bounds. Not used in CAM_TYPE_XZ_PARA
 ***
 ## Positions
 Camera's have different positioning fields.
@@ -140,8 +140,8 @@ Location in the world to put the camera. Used in `CAM_TYPE_EYEPOS_FIX`
 Offset from the actual Fixed Point that the camera looks at. In a standard camera, the actual fixpoint is usually Mario's position. (Unconfirmed)
 ### Unknown Up
 Unknown effects. If you figure it out, open a new issue and let me know.
-### VPan Axis
-Unknown effects. If you figure it out, open a new issue and let me know.
+### Panning bounds
+Determines when the camera will start catching up with Mario. Ignored if Pan Bounds is unchecked
 ***
 ## Event Properties
 Some properties are only used by events
