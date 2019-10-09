@@ -15,7 +15,7 @@ There are 5 categories:
 - `s:XXXX` Links to Player Spawns. (Example: s:0000 links to a Spawn with a Camera ID of 0)
 - `e:__________XXX` Links to a specific object. Like a launch star. (Example: e:スーパースピンドライバー:001:00番目 links to a Launch star with Camera ID 1)
 - `o:__________` Special cameras for things like the default camera the galaxy will use.
-- `g:__________` Links to ground, but nobody knows how to use it yet so there isn't any special features for it.<br/>
+- `g:__________` Links to group, but nobody knows how to use it yet so there isn't any special features for it.<br/>
 ## Event ID
 Event ID's are used for Event Cameras and link to a specific object. Launch Cam Plus has a built in list of currently known events (In English) that you can choose from. Below you can find all of the ones available.
 
